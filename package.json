@@ -1,6 +1,6 @@
 {
 	"name": "@svar-ui/vue-export-popup",
-	"version": "2.6.0",
+	"version": "2.7.1",
 	"description": "SVAR Vue Export Popup library",
 	"productTag": "export-popup",
 	"type": "module",
@@ -13,7 +13,10 @@
 		"lint": "eslint . --report-unused-disable-directives",
 		"preview": "vite preview",
 		"prepare": "husky",
-		"prettier": "prettier --write ./src/ ./demos/"
+		"prettier": "prettier --write ./src/ ./demos/ ./tests/",
+		"test": "tests/run.sh",
+		"test:refs": "TARGET=svelte tests/run.sh",
+		"test:start": "vite --config tests/vite.config.js --open"
 	},
 	"exports": {
 		".": {
@@ -35,12 +38,12 @@
 		"dist-full/index.css"
 	],
 	"dependencies": {
-		"@svar-ui/core-locales": "2.6.0",
-		"@svar-ui/export-popup-locales": "2.6.0",
-		"@svar-ui/lib-dom": "0.13.1",
-		"@svar-ui/lib-state": "1.9.7",
-		"@svar-ui/lib-vue": "1.1.0",
-		"@svar-ui/vue-core": "2.6.0"
+		"@svar-ui/core-locales": "2.6.3",
+		"@svar-ui/export-popup-locales": "2.7.0",
+		"@svar-ui/lib-dom": "0.14.2",
+		"@svar-ui/lib-state": "1.10.1",
+		"@svar-ui/lib-vue": "1.1.1",
+		"@svar-ui/vue-core": "2.6.3"
 	},
 	"peerDependencies": {
 		"vue": "^3.0.0"

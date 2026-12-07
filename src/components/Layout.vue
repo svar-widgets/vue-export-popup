@@ -199,7 +199,7 @@ function doClose() {
 	color: var(--wx-color-font);
 }
 
-.wx-tabs {
+.wx-export-popup > .wx-tabs {
 	padding: 0 20px;
 	border-bottom: var(--wx-border);
 }
